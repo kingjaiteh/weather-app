@@ -1,0 +1,16 @@
+# Don't copy node_modules (we'll install them fresh in Docker)
+node_modules
+
+# Don't copy build output (we'll build fresh in Docker)
+dist
+
+# Don't copy git history
+.git
+
+# Don't copy environment files (sensitive data)
+.env.local
+.env
+
+# Don't copy documentation
+README.md
+.gitignore
